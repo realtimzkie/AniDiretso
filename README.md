@@ -1,6 +1,6 @@
 # AniDiretso
 
-**IT317 G4 – Project Management  | Agile Developers**
+**IT317 G4 – Project Management  | Group 8**
 
 ## Project Overview
 
