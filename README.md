@@ -1,1 +1,87 @@
 # AniDiretso
+
+**IT317 – Project Management | Agile Developers**
+
+## Project Overview
+
+AniDiretso is a proposed Android mobile application designed to connect small farmers and fisherfolk (Producers) with nearby households, restaurants, and small businesses (Buyers).
+
+The proposed system aims to address the difficulties Producers face in reaching potential Buyers and promoting their available products, as well as the limited visibility Buyers have into locally available produce and seafood.
+
+This repository serves as the central workspace for project planning, documentation, backlog management, and Agile collaboration as part of our IT317 Project Management course.
+
+## Project Objectives
+
+- Establish a more direct connection between local Producers and Buyers.
+- Provide Producers with an organized platform for managing product listings, availability, and order requests.
+- Allow Buyers to conveniently discover products, submit order requests, and track order statuses.
+- Apply Agile and Scrum principles throughout the project planning process.
+- Establish a structured project plan with defined deliverables, schedules, responsibilities, and acceptance criteria.
+
+## Proposed System Features
+
+### Producer
+- Account registration and profile management
+- Product listing and availability management
+- Incoming order request management
+- Producer dashboard
+
+### Buyer
+- Account registration and profile management
+- Product browsing, searching, and filtering
+- Order request submission
+- Order status tracking
+- Buyer dashboard and in-app status indicators
+
+## Project Management Methodology
+
+The team adopts the Agile methodology using the Scrum framework. The project plan is organized into six sprints, with defined user stories, features, deliverables, and acceptance criteria.
+
+GitHub Projects serves as the team's platform for organizing the product backlog, planning sprints, assigning responsibilities, and monitoring project activities.
+
+## Product Backlog
+
+The product backlog is organized into two application epics and one delivery workstream.
+
+| Category | Description |
+|---|---|
+| Epic 1 | Account, Access & Product Listing |
+| Epic 2 | Product Discovery, Orders & Dashboards |
+| Delivery Workstream | Final Integration, Testing & Documentation |
+
+The backlog contains 14 planned features and work packages, supported by 42 proposed user stories.
+
+## Project Timeline
+
+**Project Duration:** September 15 – December 7, 2026
+
+| Phase | Planned Schedule |
+|---|---|
+| Account, Access & Product Listing | September 29 – November 9, 2026 |
+| Product Discovery, Orders & Dashboards | October 29 – November 30, 2026 |
+| Final Integration, Testing & Documentation | September 15 – December 7, 2026 |
+
+## Project Success Criteria
+
+The proposed project plan targets the following:
+
+- A fully integrated Android prototype.
+- At least 10 functional test scenarios.
+- A minimum functional testing pass rate of 90%.
+- Completion of the required project documentation and deliverables.
+
+## Project Status
+
+**Planning Stage**
+
+AniDiretso is an academic project proposal developed for the IT317 Project Management course. The repository focuses on project planning and the application of Agile project management practices. System features, implementation activities, and testing targets are proposed rather than completed.
+
+---
+
+**Agile Developers**
+
+IT317 | Project Management - G4
+
+Cebu Institute of Technology – University
+
+Academic Year 2026–2027
