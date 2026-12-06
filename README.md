@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-AniDiretso is a proposed Android mobile application designed to connect small farmers and fisherfolk (Producers) with nearby households, restaurants, and small businesses (Buyers).
+AniDiretso is a proposed Application designed to connect local farmers and fisherfolk with nearby buyers through product listings, order requests, and order status tracking. Currently in the project planning stage under Group 8 - Agile Developers for IT317 Project Management.
 
 The proposed system aims to address the difficulties Producers face in reaching potential Buyers and promoting their available products, as well as the limited visibility Buyers have into locally available produce and seafood.
 
