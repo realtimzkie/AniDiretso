@@ -1,6 +1,6 @@
 # AniDiretso
 
-**IT317 – Project Management | Agile Developers**
+**IT317 G4 – Project Management  | Agile Developers**
 
 ## Project Overview
 
@@ -69,6 +69,21 @@ The proposed project plan targets the following:
 - At least 10 functional test scenarios.
 - A minimum functional testing pass rate of 90%.
 - Completion of the required project documentation and deliverables.
+
+## Project Documentation
+
+The following documents serve as the foundation for AniDiretso's project planning and management activities.
+
+| Document | Description |
+|---|---|
+| [Project Charter](docs/01-project-initiation/Project_Charter.pdf) | Defines the project objectives, scope, stakeholders, and success criteria. |
+| [Final Proposal](docs/01-project-initiation/Final_Proposal.pdf) | Presents the proposed system, its background, and intended functionalities. |
+| [WBS and Gantt Chart](docs/02-project-planning/WBS_Gantt_Chart.xlsm) | Outlines the work breakdown structure, project schedule, and planned activities. |
+| [Product Backlog](docs/03-agile-management/Product_Backlog.xlsx) | Contains the proposed epics, features, and user stories. |
+
+## Agile Project Management
+
+The team utilizes GitHub Projects to organize the product backlog, plan sprint activities, assign responsibilities, and monitor planned project deliverables.
 
 ## Project Status
 
