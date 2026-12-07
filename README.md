@@ -84,10 +84,17 @@ The following documents serve as the foundation for AniDiretso's project plannin
 | [Definition of Ready (DoR)](docs/03-agile-management/AniDiretso_Definition_of_Ready.pdf) | Establishes the readiness criteria for planning and future development activities. |
 | [Definition of Done (DoD)](docs/03-agile-management/AniDiretso_Definition_of_Done.pdf) | Establishes the completion and quality criteria for planning and future development activities. |
 
-
 ## Agile Project Management
 
 The team utilizes GitHub Projects to organize the product backlog, plan sprint activities, assign responsibilities, and monitor planned project deliverables.
+
+## Kanban Project Board
+
+The team utilizes GitHub Projects with the Kanban method to organize the product backlog, manage planning deliverables, and monitor project progress.
+
+The board follows five workflow stages: Backlog, Ready, In Progress, In Review, and Done.
+
+[View AniDiretso Kanban Board](https://github.com/users/realtimzkie/projects/3)
 
 ## Project Status
 
