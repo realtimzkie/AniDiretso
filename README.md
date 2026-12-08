@@ -65,7 +65,7 @@ The backlog contains 14 planned features and work packages, supported by 42 prop
 
 The proposed project plan targets the following:
 
-- A fully integrated Android prototype.
+- A fully integrated Application prototype.
 - At least 10 functional test scenarios.
 - A minimum functional testing pass rate of 90%.
 - Completion of the required project documentation and deliverables.
