@@ -80,7 +80,7 @@ The following documents serve as the foundation for AniDiretso's project plannin
 | [Project Charter](docs/01-project-initiation/Project_Charter.pdf) | Defines the project objectives, scope, stakeholders, and success criteria. |
 | [Final Project](docs/01-project-initiation/Final_Project.pdf) | Presents the proposed system, its background, and intended functionalities. |
 | [WBS and Gantt Chart](docs/02-project-planning/WBS_GANTT.xlsx) | Outlines the work breakdown structure, project schedule, and planned activities. |
-| [Product Backlog](docs/03-agile-management/Product_Backlog.xlsm) | Contains the proposed epics, features, and user stories. |
+| [Product Backlog](docs/03-agile-management/GROUP8_ANIDIRITSO_Product_Backlog.xlsm) | Contains the proposed epics, features, and user stories. |
 | [Definition of Ready (DoR)](docs/03-agile-management/AniDiretso_Definition_of_Ready.pdf) | Establishes the readiness criteria for planning and future development activities. |
 | [Definition of Done (DoD)](docs/03-agile-management/AniDiretso_Definition_of_Done.pdf) | Establishes the completion and quality criteria for planning and future development activities. |
 
